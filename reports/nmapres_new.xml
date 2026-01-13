@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Tue Jan 13 16:06:31 2026 as: /usr/lib/nmap/nmap -&#45;privileged -sV -p 8080 -&#45;script vuln -oN reports/nmapres_new.txt -oX reports/nmapres_new.xml localhost -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -&#45;privileged -sV -p 8080 -&#45;script vuln -oN reports/nmapres_new.txt -oX reports/nmapres_new.xml localhost" start="1768338391" startstr="Tue Jan 13 16:06:31 2026" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1" services="8080"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<prescript><script id="broadcast-avahi-dos" output="&#xa;  Discovered hosts:&#xa;    224.0.0.251&#xa;  After NULL UDP avahi packet DoS (CVE-2011-1002).&#xa;  Hosts are all up (not vulnerable).&#xa;"/></prescript><host starttime="1768338426" endtime="1768338426"><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="127.0.0.1" addrtype="ipv4"/>
+<hostnames>
+<hostname name="localhost" type="user"/>
+<hostname name="localhost" type="PTR"/>
+</hostnames>
+<ports><port protocol="tcp" portid="8080"><state state="closed" reason="reset" reason_ttl="64"/><service name="http-proxy" method="table" conf="3"/></port>
+</ports>
+<times srtt="81" rttvar="5000" to="100000"/>
+</host>
+<runstats><finished time="1768338426" timestr="Tue Jan 13 16:07:06 2026" summary="Nmap done at Tue Jan 13 16:07:06 2026; 1 IP address (1 host up) scanned in 35.02 seconds" elapsed="35.02" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
